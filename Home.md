@@ -28,7 +28,7 @@ Bem-vindo ao guia completo de configuração de serviços essenciais no Ubuntu S
 5. **ISC DHCP Server**: Um servidor DHCP que gerencia a distribuição de endereços IP na rede, facilitando a administração da rede.
 6. **Squid**: Um proxy de cache eficiente, que otimiza o uso da banda de internet e controla o acesso a recursos da web.
 
-### Pré-requisitos
+## Pré-requisitos
 
 Antes de começarmos a configuração da máquina virtual para instalar o Ubuntu Server 24.04, é importante garantir que você atenda aos seguintes pré-requisitos:
 
@@ -47,7 +47,7 @@ Antes de começarmos a configuração da máquina virtual para instalar o Ubuntu
 
 - **Ubuntu Server 24.04 ISO**: Baixe a imagem ISO do Ubuntu Server 24.04 a partir do [site oficial do Ubuntu](https://ubuntu.com/download/server).
 
-### Configurações Recomendadas da Máquina Virtual
+## Configurações Recomendadas da Máquina Virtual
 
 Para garantir que a instalação do Ubuntu Server 24.04 ocorra sem problemas, recomenda-se configurar a máquina virtual com as seguintes especificações:
 
