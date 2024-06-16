@@ -55,7 +55,7 @@ Para garantir que a instalação do Ubuntu Server 24.04 ocorra sem problemas, re
 - **Tipo**: Linux
 - **Versão**: Ubuntu (64-bit)
 - **Memória RAM**: 2048 MB (2 GB) para um desempenho mais fluido
-- **Tamanho do Disco**: 20 GB (dinamicamente alocado)
+- **Tamanho do Disco**: 10 GB (dinamicamente alocado)
 - **Adaptadores de Rede**: Um adaptador em modo Rede Interna e um adaptador em modo Bridge.
 
 Ao final deste tutorial, você terá um ambiente de servidor completo e funcional, capaz de atender diversas necessidades de rede. [Vamos começar](https://github.com/adrianmouzinho/ubuntu-server-tutorial/wiki/00.-Instala%C3%A7%C3%A3o)!
